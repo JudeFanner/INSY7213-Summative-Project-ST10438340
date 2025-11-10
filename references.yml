@@ -1,0 +1,20 @@
+tde:
+  type: web
+  title: Introduction to Transparent Data Encryption 
+  author: "Oracle"
+  organization: "Oracle"
+  url:
+    value: https://docs.oracle.com/en/database/oracle/oracle-database/21/asoag/introduction-to-transparent-data-encryption.html#GUID-62AA9447-FDCD-4A4C-B563-32DE04D55952
+    date: 2025-11-10
+  language: en-US
+
+vpd:
+  type: web
+  title: Virtual Private Database (VPD) 
+  author: "GeeksforGeeks"
+  date: 2022-05-24
+  organization: "GeeksforGeeks"
+  url:
+    value: https://www.geeksforgeeks.org/dbms/virtual-private-database-vpd/
+    date: 2025-11-10
+  language: en-US
